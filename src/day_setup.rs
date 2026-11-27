@@ -1,14 +1,16 @@
 use std::fs;
 
 pub enum Part {
-    Sample,
+    SampleFirst,
+    SampleSecond,
     First,
     Second,
 }
 
 pub fn read_file(day: u32, part: Part) -> Vec<String> {
     let suffix = match part {
-        Part::Sample => "00",
+        Part::SampleFirst => "00a",
+        Part::SampleSecond => "00b",
         Part::First => "01",
         Part::Second => "02",
     };
