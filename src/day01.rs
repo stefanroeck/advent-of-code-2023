@@ -1,4 +1,5 @@
-include!("day_setup.rs");
+use crate::day_setup::Part;
+use crate::day_setup::read_file;
 
 pub fn day01() {
     assert_eq!(solve(Part::SampleFirst, false), 142);
